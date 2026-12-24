@@ -1,7 +1,7 @@
 {
-  "code": 1,
-  "nom": "1.0",
+  "code": 2,
+  "nom": "1.0.1",
   "url": "https://github.com/babealie-code/Blindspot/raw/main/Dossard.apk",
-  "fr": "Première version officielle.",
-  "en": "First official release."
+  "fr": "L'exemple de replay ne ferme plus l'appli, et le plan se télécharge mieux.",
+  "en": "The sample replay no longer closes the app, and maps download more reliably."
 }

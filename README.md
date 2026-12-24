@@ -8,7 +8,7 @@
 
 ### [Download · Télécharger Dossard.apk](https://github.com/babealie-code/Blindspot/raw/main/Dossard.apk)
 
-Version 1.0, Android 8 +
+Version 1.0.1, Android 8 +
 
 [English](#english) | [Français](#français)
 
@@ -38,7 +38,7 @@ The app is in English or French, depending on the phone's language.
 1. On the Android phone, open this page in Chrome and tap **Download**.
 2. Chrome may say the file could be harmful. It says so for apps that don't come from the Play Store. Tap **Download anyway**.
 3. Open the file. The first time, Android asks you to allow Chrome to install apps: turn it on, go back, tap **Install**.
-4. Open Dossard once with a connection and fill in the profile. The Mont-Tremblant trail map then downloads by itself.
+4. Open Dossard once with a connection and fill in the profile. The Mont-Tremblant trail map then downloads by itself; if the map servers are busy, it tries again.
 
 When a new version is out, the app says so and gives you the button. It installs over the old one and keeps your days.
 
@@ -92,7 +92,7 @@ L'application est en français ou en anglais, selon la langue du téléphone.
 1. Sur le téléphone Android, ouvre cette page dans Chrome et touche **Télécharger**.
 2. Chrome peut dire que le fichier est peut-être dangereux. Il le dit pour les applications qui ne viennent pas du Play Store. Touche **Télécharger quand même**.
 3. Ouvre le fichier. La première fois, Android demande d'autoriser Chrome à installer des applications : active, reviens en arrière, touche **Installer**.
-4. Ouvre Dossard une fois avec du réseau et remplis le profil. Le plan de Mont-Tremblant se télécharge ensuite tout seul.
+4. Ouvre Dossard une fois avec du réseau et remplis le profil. Le plan de Mont-Tremblant se télécharge ensuite tout seul ; si les serveurs de cartes sont occupés, l'application recommence.
 
 Quand une nouvelle version sort, l'application le dit et donne le bouton. Elle s'installe par-dessus l'ancienne et garde tes journées.
 
