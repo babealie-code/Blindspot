@@ -8,7 +8,7 @@
 
 ### [Download · Télécharger Dossard.apk](https://github.com/babealie-code/Blindspot/raw/main/Dossard.apk)
 
-Version 1.0.2, Android 8 +
+Version 1.0.3, Android 8 +
 
 [English](#english) | [Français](#français)
 
@@ -53,14 +53,14 @@ When a new version is out, the app says so and gives you the button. It installs
 | Reading | Source | Limit |
 |---|---|---|
 | Speed | GPS, once per second, slope included | Doubtful readings are discarded. A phone is typically [about 2 km/h off](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12349078/), more at high speed. |
-| Elevation, vertical | Barometer adjusted on terrain data | A few metres. |
+| Elevation, vertical | Barometer and GPS together, corrected for cold air | A few metres. |
 | Lean angle | Gyroscope, accelerometer, compass | Your upper body's angle, not the board's edge angle. |
 | Jumps | Free-fall time, then impact | At least 0.3 s in the air. |
 | Trail | Your track compared with the map | As good as OpenStreetMap is. |
 | Weather, wind | Open-Meteo model | An estimate for the area, not a measurement on the trail. |
 | Binding setting | ISO 11088 table | A starting value. Have a technician set and test your bindings. |
 
-Maps don't show which trails are open. Calculations are tested on simulated days; the first real days are being checked. If a number looks wrong, open the day, tap **Export**, then **Send the readings**.
+Maps don't show which trails are open. Calculations are tested on simulated days and checked against a first real day at Tremblant. If a number looks wrong, open the day, tap **Export**, then **Send the readings**.
 
 ### Privacy
 
@@ -107,14 +107,14 @@ Quand une nouvelle version sort, l'application le dit et donne le bouton. Elle s
 | Indicateur | Source | Limite |
 |---|---|---|
 | Vitesse | GPS, une fois par seconde, pente comprise | Les mesures douteuses sont écartées. Un téléphone se trompe en général [d'environ 2 km/h](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12349078/), davantage à grande vitesse. |
-| Altitude, dénivelé | Baromètre recalé sur le relief | Quelques mètres. |
+| Altitude, dénivelé | Baromètre et GPS ensemble, corrigés du froid | Quelques mètres. |
 | Inclinaison | Gyroscope, accéléromètre, boussole | Angle du buste, pas de la carre. |
 | Sauts | Temps de chute libre, puis choc | Au moins 0,3 s en l'air. |
 | Piste | Ton trajet comparé au plan | Vaut ce que vaut OpenStreetMap. |
 | Météo, vent | Modèle d'Open-Meteo | Estimation du secteur, pas une mesure sur la piste. |
 | Serrage des fixations | Tableau ISO 11088 | Valeur de départ. Fais régler et tester tes fixations par un technicien. |
 
-Les plans ne disent pas quelles pistes sont ouvertes. Les calculs sont testés sur des journées simulées ; les premières vraies journées sont en cours de vérification. Si un chiffre semble faux, ouvre la journée, touche **Exporter**, puis **Envoyer les mesures**.
+Les plans ne disent pas quelles pistes sont ouvertes. Les calculs sont testés sur des journées simulées et vérifiés sur une première vraie journée à Tremblant. Si un chiffre semble faux, ouvre la journée, touche **Exporter**, puis **Envoyer les mesures**.
 
 ### Vie privée
 

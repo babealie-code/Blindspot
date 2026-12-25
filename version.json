@@ -1,7 +1,7 @@
 {
-  "code": 3,
-  "nom": "1.0.2",
+  "code": 4,
+  "nom": "1.0.3",
   "url": "https://github.com/babealie-code/Blindspot/raw/main/Dossard.apk",
-  "fr": "Des vitesses plus justes, pente comprise. Tes journées sont recalculées.",
-  "en": "More accurate speeds, slope included. Your past days are recalculated."
+  "fr": "Écran en direct et dénivelé corrigés. Tes journées sont recalculées.",
+  "en": "Live screen and vertical corrected. Your past days are recalculated."
 }
