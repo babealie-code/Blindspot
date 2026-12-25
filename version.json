@@ -1,7 +1,7 @@
 {
-  "code": 2,
-  "nom": "1.0.1",
+  "code": 3,
+  "nom": "1.0.2",
   "url": "https://github.com/babealie-code/Blindspot/raw/main/Dossard.apk",
-  "fr": "L'exemple de replay ne ferme plus l'appli, et le plan se télécharge mieux.",
-  "en": "The sample replay no longer closes the app, and maps download more reliably."
+  "fr": "Des vitesses plus justes, pente comprise. Tes journées sont recalculées.",
+  "en": "More accurate speeds, slope included. Your past days are recalculated."
 }
